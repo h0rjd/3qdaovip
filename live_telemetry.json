@@ -2,241 +2,24 @@
   "schemaVersion": "3.8",
   "runNumber": 534,
   "runId": 46433106630,
-  "updatedAtIso": "2026-11-30T14:54:03.008Z",
-  "updatedAtVn": "2026-11-30 21:54:03",
-  "uptimeMin": 59.63,
+  "updatedAtIso": "2026-11-30T14:54:46.526Z",
+  "updatedAtVn": "2026-11-30 21:54:46",
+  "uptimeMin": 60.36,
   "server": "Tam Quốc S6",
-  "isLobbyHealthy": true,
+  "isLobbyHealthy": false,
+  "isYielding": true,
+  "yieldEndTime": 1796051686525,
   "roleName": "s6.TàoPhi",
   "level": 123,
   "stage": 9280,
   "towerFloor": 1109,
   "basePower": 711922366,
-  "currentPower": 495219040,
+  "currentPower": 159412309,
   "initialJade": 63231,
   "jade": 64484,
-  "deltaJade": 1253,
   "totalRescued": 22,
   "totalRescuedKnb": 1100,
-  "knbPerHour": 1106.8,
-  "rescuesPerHour": 22.14,
-  "totalScanned": 11808,
-  "scansPerMin": 198,
-  "rescueTelemetry": {
-    "rescuedCount": 22,
-    "rescuedKnbTotal": 1100,
-    "totalRescueScanned": 11808,
-    "totalWaves": 7604,
-    "occupiedFound": 50,
-    "winnableFights": 22,
-    "winCount": 22,
-    "lossCount": 0,
-    "skippedStrongRobbers": 28,
-    "code66Count": 0,
-    "myFullPower": 711922366,
-    "winRatioLimit": 1.03,
-    "currentHeroCount": 4,
-    "currentScoutPower": 495219040,
-    "totalScoutCombos": 62,
-    "hotVictimCount": 137,
-    "patrolPoolSize": 1585,
-    "dailyMaxedCount": 127,
-    "rankPagesCrawled": 741,
-    "tierStats": {
-      "1": {
-        "waves": 2932,
-        "unique": 1503,
-        "burning": 1,
-        "occupied": 0,
-        "winnable": 0,
-        "wins": 0,
-        "losses": 0,
-        "tooStrong": 0,
-        "lastRealPow": 116469400
-      },
-      "2": {
-        "waves": 1168,
-        "unique": 437,
-        "burning": 0,
-        "occupied": 0,
-        "winnable": 0,
-        "wins": 0,
-        "losses": 0,
-        "tooStrong": 0,
-        "lastRealPow": 107951069
-      },
-      "3": {
-        "waves": 1032,
-        "unique": 362,
-        "burning": 0,
-        "occupied": 0,
-        "winnable": 0,
-        "wins": 0,
-        "losses": 0,
-        "tooStrong": 0,
-        "lastRealPow": 316090978
-      },
-      "4": {
-        "waves": 1028,
-        "unique": 328,
-        "burning": 0,
-        "occupied": 0,
-        "winnable": 0,
-        "wins": 0,
-        "losses": 0,
-        "tooStrong": 0,
-        "lastRealPow": 495219040
-      },
-      "5": {
-        "waves": 1444,
-        "unique": 495,
-        "burning": 5,
-        "occupied": 0,
-        "winnable": 0,
-        "wins": 0,
-        "losses": 0,
-        "tooStrong": 0,
-        "lastRealPow": 603364387
-      }
-    },
-    "recentRescueEvents": [
-      {
-        "t": 1796047774799,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s35.BéHiểuMạn",
-        "robber": "s38.LươngHồngBa",
-        "robPow": 310033377
-      },
-      {
-        "t": 1796048145185,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s10.LụcNhĩMỹHầu",
-        "robber": "s9.Vịtsunneyo",
-        "robPow": 437995804
-      },
-      {
-        "t": 1796048415137,
-        "kind": "too_strong",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s11.VôSong",
-        "robber": "s17.Tean",
-        "robPow": 1591206854
-      },
-      {
-        "t": 1796048806273,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s9.NhậtTríViễn",
-        "robber": "s3.Dạ",
-        "robPow": 340422106
-      },
-      {
-        "t": 1796048876419,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s3.Hoang",
-        "robber": "s10.QuânMạcTiếu",
-        "robPow": 447380857
-      },
-      {
-        "t": 1796048926960,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s27.HiệpHànLâm",
-        "robber": "s13.PhươngThuHàn",
-        "robPow": 316786720
-      },
-      {
-        "t": 1796049085792,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s29.TomNguyen",
-        "robber": "s13.PhươngThuHàn",
-        "robPow": 316492202
-      },
-      {
-        "t": 1796049118846,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s36.TrHuuLoc",
-        "robber": "s52.ÂnHàmSúc",
-        "robPow": 349729391
-      },
-      {
-        "t": 1796049130105,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra Liên SV",
-        "victim": "s52.ÂnHàmSúc",
-        "robber": "s52.bebaby",
-        "robPow": 388233058
-      },
-      {
-        "t": 1796049219186,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra Liên SV",
-        "victim": "s17.Shiraori",
-        "robber": "s12.Bk•HàoTổng",
-        "robPow": 691350176
-      },
-      {
-        "t": 1796050161955,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "Anh Hùng",
-        "robber": "s8. phíBạchDung",
-        "robPow": 397400082
-      },
-      {
-        "t": 1796050190471,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra Bang",
-        "victim": "s6.Xshadow",
-        "robber": "s6.MVP",
-        "robPow": 616243557
-      },
-      {
-        "t": 1796050238347,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s4.PhúNhịĐại",
-        "robber": "s8. phíBạchDung",
-        "robPow": 397400082
-      },
-      {
-        "t": 1796050318142,
-        "kind": "win",
-        "tier": 5,
-        "src": "Tuần Tra Bang",
-        "victim": "s6.LGDxTrầnHàLinh",
-        "robber": "s6.MVP",
-        "robPow": 616243557
-      },
-      {
-        "t": 1796050333366,
-        "kind": "win",
-        "tier": 5,
-        "src": "Mục Tiêu Nóng Liên SV",
-        "victim": "s12.BeNhims",
-        "robber": "s6.MVP",
-        "robPow": 616243557
-      }
-    ]
-  },
+  "totalScanned": 11895,
   "toggles": {
     "auto_stage": true,
     "auto_tower": false,
@@ -273,13 +56,6 @@
     "mod_headframe_title": true
   },
   "recentLogs": [
-    "[2026-11-30 21:50:36] [AutoBot] 2:50:36 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s4.PhúNhịĐại] (ID: 305598169140) đang bị cướp bởi [s8. phíBạchDung]! Đang kiểm tra LC kẻ địch...",
-    "[2026-11-30 21:50:37] [AutoBot] 2:50:37 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Chuẩn bị giải cứu [s4.PhúNhịĐại] (Đánh đuổi [s8. phíBạchDung]) (+50 KNB)...",
-    "[2026-11-30 21:50:37] [AutoBot] 2:50:37 PM ⚔️ [Farm KNB] Đã khôi phục 100% full đội hình (6 tướng • LC 711,922,366) sẵn sàng chiến đấu!",
-    "[2026-11-30 21:50:38] [AutoBot] 2:50:38 PM 💎 [Farm KNB] 🎉 GIẢI CỨU THÀNH CÔNG [s4.PhúNhịĐại] (Đánh đuổi [s8. phíBạchDung])! +50 KNB (Tổng: 1,000 KNB • 20 lượt)!",
-    "[2026-11-30 21:50:45] [AutoBot] 2:50:45 PM 🟢 [Hệ Thống] Trực chiến: Ải [9280] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 18 | LC: 711,922,366 (Hạ LC dò: 248,557,477 • 2 tướng) | Tự động: BẬT",
-    "[2026-11-30 21:50:56] [AutoBot] 2:50:56 PM 📊 [Farm KNB] Đã quét: 11,249 nhà (Đội dò: 2 tướng • Kho Liên SV: 1585) | Giải cứu: 20 lượt (+1,000 KNB • Bỏ qua quá LC: 28) | KNB: 64,379",
-    "[2026-11-30 21:51:06] [AutoBot] 2:51:06 PM 🟢 [Hệ Thống] Trực chiến: Ải [9280] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 18 | LC: 711,922,366 (Hạ LC dò: 159,412,309 • 3 tướng) | Tự động: BẬT",
     "[2026-11-30 21:51:23] [AutoBot] 2:51:23 PM 📊 [Farm KNB] Đã quét: 11,305 nhà (Đội dò: 5 tướng • Kho Liên SV: 1585) | Giải cứu: 20 lượt (+1,000 KNB • Bỏ qua quá LC: 28) | KNB: 64,379",
     "[2026-11-30 21:51:23] [AutoBot] 2:51:23 PM ⛰️ [Côn Lôn] Đã thu hoạch rương Treo Máy Côn Lôn Khư (Tầng 80)!",
     "[2026-11-30 21:51:26] [AutoBot] 2:51:26 PM 🟢 [Hệ Thống] Trực chiến: Ải [9280] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 18 | LC: 711,922,366 (Hạ LC dò: 91,708,455 • 1 tướng) | Tự động: BẬT",
@@ -307,6 +83,13 @@
     "[2026-11-30 21:53:36] [AutoBot] 2:53:36 PM 📊 [Farm KNB] Đã quét: 11,715 nhà (Đội dò: 1 tướng • Kho Liên SV: 1585) | Giải cứu: 22 lượt (+1,100 KNB • Bỏ qua quá LC: 28) | KNB: 64,484",
     "[2026-11-30 21:53:39] [AutoBot] 2:53:39 PM 🌾 Gia Viên: Tự động thu hoạch sản lượng công trình (Gỗ, Vàng...) & Binh lính!",
     "[2026-11-30 21:53:51] [AutoBot] 2:53:51 PM 🟢 [Hệ Thống] Trực chiến: Ải [9280] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 18 | LC: 711,922,366 (Hạ LC dò: 159,412,309 • 1 tướng) | Tự động: BẬT",
-    "[2026-11-30 21:54:02] [AutoBot] 2:54:02 PM 📊 [Farm KNB] Đã quét: 11,808 nhà (Đội dò: 4 tướng • Kho Liên SV: 1585) | Giải cứu: 22 lượt (+1,100 KNB • Bỏ qua quá LC: 28) | KNB: 64,484"
+    "[2026-11-30 21:54:02] [AutoBot] 2:54:02 PM 📊 [Farm KNB] Đã quét: 11,808 nhà (Đội dò: 4 tướng • Kho Liên SV: 1585) | Giải cứu: 22 lượt (+1,100 KNB • Bỏ qua quá LC: 28) | KNB: 64,484",
+    "[2026-11-30 21:54:12] [AutoBot] 2:54:12 PM 🟢 [Hệ Thống] Trực chiến: Ải [9280] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 18 | LC: 711,922,366 (Hạ LC dò: 320,595,507 • 3 tướng) | Tự động: BẬT",
+    "[2026-11-30 21:54:28] [AutoBot] 2:54:28 PM 📊 [Farm KNB] Đã quét: 11,866 nhà (Đội dò: 4 tướng • Kho Liên SV: 1585) | Giải cứu: 22 lượt (+1,100 KNB • Bỏ qua quá LC: 28) | KNB: 64,484",
+    "[2026-11-30 21:54:33] [AutoBot] 2:54:33 PM 🟢 [Hệ Thống] Trực chiến: Ải [9280] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 18 | LC: 711,922,366 (Hạ LC dò: 107,951,069 • 1 tướng) | Tự động: BẬT",
+    "[2026-11-30 21:54:45] [AutoBot] 2:54:45 PM 📱 [Nhường Máy] Bắt được sự kiện đăng nhập trùng thiết bị (evt_LoginKickSc _res=1) -> Nhường máy ngay!",
+    "[2026-11-30 21:54:45] 📱 [Nhường Máy] Nhận tín hiệu KICK thiết bị khác từ game -> Ngắt tiến trình Chromium ngay lập tức (0ms) để giải phóng kết nối cho Điện thoại!",
+    "[2026-11-30 21:54:45] 📱 [Nhường Máy] Phát hiện tài khoản đăng nhập từ Điện thoại/PC! Đóng trình duyệt ngay, tạm dừng 20 phút rồi tự động kết nối lại...",
+    "[2026-11-30 21:54:46] [Telegram] ✅ Đã gửi báo cáo & bảng điều khiển về Telegram thành công!"
   ]
 }
