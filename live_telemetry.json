@@ -2,9 +2,9 @@
   "schemaVersion": "3.8",
   "runNumber": 622,
   "runId": 50128062770,
-  "updatedAtIso": "2026-12-17T20:37:54.331Z",
-  "updatedAtVn": "2026-12-18 03:37:54",
-  "uptimeMin": 121.07,
+  "updatedAtIso": "2026-12-17T20:41:00.853Z",
+  "updatedAtVn": "2026-12-18 03:41:00",
+  "uptimeMin": 124.18,
   "server": "Tam Quốc S6",
   "isLobbyHealthy": true,
   "roleName": "s6.TàoPhi",
@@ -20,27 +20,27 @@
   "totalRescuedKnb": 0,
   "knbPerHour": 0,
   "rescuesPerHour": 0,
-  "totalScanned": 12322,
+  "totalScanned": 12696,
   "scansPerMin": 102,
   "rescueTelemetry": {
     "rescuedCount": 0,
     "rescuedKnbTotal": 0,
-    "totalRescueScanned": 12322,
-    "totalWaves": 13056,
-    "occupiedFound": 32,
+    "totalRescueScanned": 12696,
+    "totalWaves": 13513,
+    "occupiedFound": 49,
     "winnableFights": 1,
     "winCount": 0,
     "lossCount": 1,
-    "skippedStrongRobbers": 31,
+    "skippedStrongRobbers": 48,
     "code66Count": 0,
     "myFullPower": 872359922,
     "winRatioLimit": 1.03,
     "currentHeroCount": 6,
     "currentScoutPower": 872359922,
     "totalScoutCombos": 62,
-    "hotVictimCount": 48,
+    "hotVictimCount": 50,
     "patrolPoolSize": 1246,
-    "dailyMaxedCount": 81,
+    "dailyMaxedCount": 79,
     "rankPagesCrawled": 739,
     "tierStats": {
       "1": {
@@ -66,8 +66,8 @@
         "lastRealPow": 0
       },
       "3": {
-        "waves": 13056,
-        "unique": 1098,
+        "waves": 13513,
+        "unique": 1128,
         "burning": 0,
         "occupied": 0,
         "winnable": 0,
@@ -101,7 +101,88 @@
     },
     "recentRescueEvents": [
       {
-        "t": 1797532793224,
+        "t": 1797539886903,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Mục Tiêu Nóng Liên SV",
+        "victim": "s15.HànPhiTử",
+        "robber": "s22.Baraka",
+        "robPow": 1343800097
+      },
+      {
+        "t": 1797539887130,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Mục Tiêu Nóng Liên SV",
+        "victim": "s22.Ace1990",
+        "robber": "s15.TịnhHướngLộ",
+        "robPow": 923543290
+      },
+      {
+        "t": 1797539893766,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Mục Tiêu Nóng Liên SV",
+        "victim": "s16.MrBum",
+        "robber": "s14.hoangne",
+        "robPow": 1457041949
+      },
+      {
+        "t": 1797539981114,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Mục Tiêu Nóng Liên SV",
+        "victim": "s20.Dante",
+        "robber": "s31.ATM",
+        "robPow": 3207479381
+      },
+      {
+        "t": 1797539986295,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Tuần Tra BXH Liên SV",
+        "victim": "s20.❤️Kẹo°Bông°Gòn❤️",
+        "robber": "s13.PennyLin",
+        "robPow": 2435275654
+      },
+      {
+        "t": 1797539986295,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Tuần Tra BXH Liên SV",
+        "victim": "s33.TM⭐️ThầnChiến",
+        "robber": "s29.QuangHuy",
+        "robPow": 1255460482
+      },
+      {
+        "t": 1797539994026,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Mục Tiêu Nóng Liên SV",
+        "victim": "s23.ròm",
+        "robber": "s20.❤️Kẹo°Bông°Gòn❤️",
+        "robPow": 1588657160
+      },
+      {
+        "t": 1797540000495,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Mục Tiêu Nóng Liên SV",
+        "victim": "s27.Riika",
+        "robber": "s26.destiny",
+        "robPow": 1435040136
+      },
+      {
+        "t": 1797540005144,
+        "kind": "too_strong",
+        "tier": 3,
+        "src": "Tuần Tra Liên SV",
+        "victim": "s5.AnhChồngMayMắn",
+        "robber": "s1.Sói",
+        "robPow": 1496124148
+      },
+      {
+        "t": 1797540009752,
         "kind": "too_strong",
         "tier": 3,
         "src": "Tuần Tra BXH Liên SV",
@@ -110,16 +191,16 @@
         "robPow": 1224735315
       },
       {
-        "t": 1797532793438,
+        "t": 1797540009753,
         "kind": "too_strong",
         "tier": 3,
         "src": "Tuần Tra BXH Liên SV",
         "victim": "s4.ACE•SóiBéTí",
         "robber": "s7.MamGungHP",
-        "robPow": 1025147461
+        "robPow": 1024953914
       },
       {
-        "t": 1797532797057,
+        "t": 1797540009753,
         "kind": "too_strong",
         "tier": 3,
         "src": "Tuần Tra BXH Liên SV",
@@ -128,7 +209,7 @@
         "robPow": 1365392718
       },
       {
-        "t": 1797532797058,
+        "t": 1797540009754,
         "kind": "too_strong",
         "tier": 3,
         "src": "Tuần Tra Liên SV",
@@ -137,103 +218,22 @@
         "robPow": 1115621217
       },
       {
-        "t": 1797532797278,
+        "t": 1797540009754,
         "kind": "too_strong",
         "tier": 3,
         "src": "Tuần Tra BXH Liên SV",
         "victim": "s10.1992",
         "robber": "s9.LọVươngChíTôn",
-        "robPow": 1196730804
+        "robPow": 1025380633
       },
       {
-        "t": 1797532800891,
+        "t": 1797540015319,
         "kind": "too_strong",
         "tier": 3,
         "src": "Tuần Tra BXH Liên SV",
         "victim": "s8.LingLing",
         "robber": "s8.Popeyes",
-        "robPow": 12834991070
-      },
-      {
-        "t": 1797533138015,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s4.ACE•ThíchKhách",
-        "robber": "s4.ACE•SóiBéTí",
-        "robPow": 1145067530
-      },
-      {
-        "t": 1797533868255,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s15.ThịThiênHoa",
-        "robber": "s16.Knaww",
-        "robPow": 2379088289
-      },
-      {
-        "t": 1797534823196,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s21.Draco",
-        "robber": "s18.Elnino0211",
-        "robPow": 2655187480
-      },
-      {
-        "t": 1797535618451,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s17.ChuẩnKíDao",
-        "robber": "s21.NamNhạcÝ",
-        "robPow": 1148939457
-      },
-      {
-        "t": 1797535899702,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Tuần Tra Liên SV",
-        "victim": "s15.TịnhHướngLộ",
-        "robber": "s22.KuTin_3Tuổi",
-        "robPow": 2281498691
-      },
-      {
-        "t": 1797536866062,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Tuần Tra BXH Liên SV",
-        "victim": "s11.VôSong",
-        "robber": "s11.•Itachi•",
-        "robPow": 1016735945
-      },
-      {
-        "t": 1797538115780,
-        "kind": "loss",
-        "tier": 3,
-        "src": "Tuần Tra Liên SV",
-        "victim": "s12.KhánhDuy",
-        "robber": "s12.WuanZu",
-        "robPow": 897989978
-      },
-      {
-        "t": 1797539868834,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Mục Tiêu Nóng Liên SV",
-        "victim": "s12.BeNhims",
-        "robber": "s6.HộVệTinhAnh3",
-        "robPow": 1458168310
-      },
-      {
-        "t": 1797539869056,
-        "kind": "too_strong",
-        "tier": 3,
-        "src": "Mục Tiêu Nóng Liên SV",
-        "victim": "s12.CửuCa",
-        "robber": "s11.❀ThwThw❀",
-        "robPow": 1057327188
+        "robPow": 1423016286
       }
     ]
   },
@@ -273,40 +273,40 @@
     "mod_headframe_title": true
   },
   "recentLogs": [
-    "[2026-12-18 03:33:47] [AutoBot] 8:33:47 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:33:54] [AutoBot] 8:33:54 PM 📊 [Farm KNB] Đã quét: 11,824 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:34:07] [AutoBot] 8:34:07 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
-    "[2026-12-18 03:34:10] [AutoBot] 8:34:10 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:34:20] [AutoBot] 8:34:20 PM 📊 [Farm KNB] Đã quét: 11,850 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:34:30] [AutoBot] 8:34:30 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:34:47] [AutoBot] 8:34:47 PM 📊 [Farm KNB] Đã quét: 11,903 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:34:47] [AutoBot] 8:34:47 PM 🌾 Gia Viên: Tự động thu hoạch sản lượng công trình (Gỗ, Vàng...) & Binh lính!",
-    "[2026-12-18 03:34:48] [AutoBot] 8:34:48 PM ❤️ [Bạn Bè] Tự động Tặng & Nhận Tim/Quà Bạn Bè 1-chạm!",
-    "[2026-12-18 03:34:51] [AutoBot] 8:34:51 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:34:53] [AutoBot] 8:34:53 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
-    "[2026-12-18 03:35:11] [AutoBot] 8:35:11 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:35:12] [AutoBot] 8:35:12 PM 📊 [Farm KNB] Đã quét: 11,995 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:35:32] [Trạng Thái] s6.TàoPhi | Ải: 10480 | LC: 872,359,922 | KNB: 209,591 | Giải cứu: 0 lượt (+0 KNB) | Đã quét: 12,044 nhà (~101 nhà/p)",
-    "[2026-12-18 03:35:32] [AutoBot] 8:35:32 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:35:38] [AutoBot] 8:35:38 PM 📊 [Farm KNB] Đã quét: 12,069 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:35:48] [AutoBot] 8:35:48 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
-    "[2026-12-18 03:35:53] [AutoBot] 8:35:53 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:36:03] [AutoBot] 8:36:03 PM 📊 [Farm KNB] Đã quét: 12,115 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:36:14] [AutoBot] 8:36:14 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:36:24] [AutoBot] 8:36:24 PM 🌾 Gia Viên: Tự động thu hoạch sản lượng công trình (Gỗ, Vàng...) & Binh lính!",
-    "[2026-12-18 03:36:29] [AutoBot] 8:36:29 PM 📊 [Farm KNB] Đã quét: 12,141 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:36:35] [AutoBot] 8:36:35 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:36:39] [AutoBot] 8:36:39 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
-    "[2026-12-18 03:36:55] [AutoBot] 8:36:55 PM 📊 [Farm KNB] Đã quét: 12,201 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:36:56] [AutoBot] 8:36:56 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:37:16] [AutoBot] 8:37:16 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:37:21] [AutoBot] 8:37:21 PM 📊 [Farm KNB] Đã quét: 12,227 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:37:24] [AutoBot] 8:37:24 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
-    "[2026-12-18 03:37:37] [AutoBot] 8:37:37 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
-    "[2026-12-18 03:37:48] [AutoBot] 8:37:48 PM 📊 [Farm KNB] Đã quét: 12,296 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 29) | KNB: 209,591",
-    "[2026-12-18 03:37:48] [AutoBot] 8:37:48 PM ⚔️ [Farm KNB • Mục Tiêu Nóng Liên SV] Phát hiện gia viên [s12.BeNhims] (ID: 305598431912) đang bị cướp bởi [s6.HộVệTinhAnh3]! Đang kiểm tra LC kẻ địch...",
-    "[2026-12-18 03:37:48] [AutoBot] 8:37:48 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s6.HộVệTinhAnh3] có LC 1,458,168,310 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
-    "[2026-12-18 03:37:49] [AutoBot] 8:37:49 PM ⚔️ [Farm KNB • Mục Tiêu Nóng Liên SV] Phát hiện gia viên [s12.CửuCa] (ID: 301303464181) đang bị cướp bởi [s11.❀ThwThw❀]! Đang kiểm tra LC kẻ địch...",
-    "[2026-12-18 03:37:49] [AutoBot] 8:37:49 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s11.❀ThwThw❀] có LC 1,057,327,188 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!"
+    "[2026-12-18 03:39:41] [AutoBot] 8:39:41 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s31.ATM] có LC 3,207,479,381 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:39:42] [AutoBot] 8:39:42 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
+    "[2026-12-18 03:39:46] [AutoBot] 8:39:46 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s20.❤️Kẹo°Bông°Gòn❤️] (ID: 301303727341) đang bị cướp bởi [s13.PennyLin]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:39:46] [AutoBot] 8:39:46 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s13.PennyLin] có LC 2,435,275,654 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:39:46] [AutoBot] 8:39:46 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s33.TM⭐️ThầnChiến] (ID: 301304152473) đang bị cướp bởi [s29.QuangHuy]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:39:46] [AutoBot] 8:39:46 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s29.QuangHuy] có LC 1,255,460,482 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:39:54] [AutoBot] 8:39:54 PM ⚔️ [Farm KNB • Mục Tiêu Nóng Liên SV] Phát hiện gia viên [s23.ròm] (ID: 305598791840) đang bị cướp bởi [s20.❤️Kẹo°Bông°Gòn❤️]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:39:54] [AutoBot] 8:39:54 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s20.❤️Kẹo°Bông°Gòn❤️] có LC 1,588,657,160 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:39:56] [AutoBot] 8:39:56 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
+    "[2026-12-18 03:39:58] [AutoBot] 8:39:58 PM 📊 [Farm KNB] Đã quét: 12,547 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 40) | KNB: 209,591",
+    "[2026-12-18 03:40:00] [AutoBot] 8:40:00 PM ⚔️ [Farm KNB • Mục Tiêu Nóng Liên SV] Phát hiện gia viên [s27.Riika] (ID: 301303956074) đang bị cướp bởi [s26.destiny]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:00] [AutoBot] 8:40:00 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s26.destiny] có LC 1,435,040,136 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:03] [AutoBot] 8:40:03 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
+    "[2026-12-18 03:40:05] [AutoBot] 8:40:05 PM ⚔️ [Farm KNB • Tuần Tra Liên SV] Phát hiện gia viên [s5.AnhChồngMayMắn] (ID: 305598203366) đang bị cướp bởi [s1.Sói]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:05] [AutoBot] 8:40:05 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s1.Sói] có LC 1,496,124,148 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:06] [AutoBot] 8:40:06 PM ❤️ [Bạn Bè] Tự động Tặng & Nhận Tim/Quà Bạn Bè 1-chạm!",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s7.THÍCHĐỦTHỨ] (ID: 301303300128) đang bị cướp bởi [s7.Dolia]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s7.Dolia] có LC 1,224,735,315 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s4.ACE•SóiBéTí] (ID: 305598169181) đang bị cướp bởi [s7.MamGungHP]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s7.MamGungHP] có LC 1,024,953,914 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s23.Luffy°Mũ°Rơm] (ID: 305598792140) đang bị cướp bởi [s20.2T]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s20.2T] có LC 1,365,392,718 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM ⚔️ [Farm KNB • Tuần Tra Liên SV] Phát hiện gia viên [s7.MamGungHP] (ID: 301303300667) đang bị cướp bởi [s8.꧁DHBG꧂]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s8.꧁DHBG꧂] có LC 1,115,621,217 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s10.1992] (ID: 305598366155) đang bị cướp bởi [s9.LọVươngChíTôn]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:09] [AutoBot] 8:40:09 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s9.LọVươngChíTôn] có LC 1,025,380,633 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:15] [AutoBot] 8:40:15 PM ⚔️ [Farm KNB • Tuần Tra BXH Liên SV] Phát hiện gia viên [s8.LingLing] (ID: 301303333091) đang bị cướp bởi [s8.Popeyes]! Đang kiểm tra LC kẻ địch...",
+    "[2026-12-18 03:40:15] [AutoBot] 8:40:15 PM 🛡️ [Farm KNB • Bỏ Qua] Kẻ cướp [s8.Popeyes] có LC 1,423,016,286 > 103% LC mình (872,359,922) -> Bỏ qua ngay, không tốn trận!",
+    "[2026-12-18 03:40:23] [AutoBot] 8:40:23 PM 📊 [Farm KNB] Đã quét: 12,589 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 48) | KNB: 209,591",
+    "[2026-12-18 03:40:24] [AutoBot] 8:40:24 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
+    "[2026-12-18 03:40:40] [Trạng Thái] s6.TàoPhi | Ải: 10480 | LC: 872,359,922 | KNB: 209,591 | Giải cứu: 0 lượt (+0 KNB) | Đã quét: 12,606 nhà (~102 nhà/p)",
+    "[2026-12-18 03:40:44] [AutoBot] 8:40:44 PM 🟢 [Hệ Thống] Trực chiến: Ải [10480] (Đợt 1/5) [Tự vượt ải: TẮT] | Gia Viên: Giai Đoạn 20 | LC: 872,359,922 | Tự động: BẬT",
+    "[2026-12-18 03:40:49] [AutoBot] 8:40:49 PM 📊 [Farm KNB] Đã quét: 12,639 nhà (Đội dò: 6 tướng • Kho Liên SV: 1246) | Giải cứu: 0 lượt (+0 KNB • Bỏ qua quá LC: 48) | KNB: 209,591",
+    "[2026-12-18 03:40:51] [AutoBot] 8:40:51 PM ⚔️ [Quần Hùng Trục Lộc] Tự động đánh trận xếp hạng đầu tiên để mở khóa Càn Quét Nhanh (0 KNB)!",
+    "[2026-12-18 03:40:52] [AutoBot] 8:40:52 PM ⏳ [Đấu Trường] Đã hoàn thành hết lượt khiêu chiến miễn phí hôm nay (Đã đánh 6 trận) -> Ước tính tạm nghỉ chờ qua ngày mới (không spam)!"
   ]
 }
